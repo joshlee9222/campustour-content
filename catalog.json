@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "schemaVersion": 1,
+  "updatedAt": "2026-07-13T02:19:10Z",
   "campuses": [
     {
       "id": "harvard",
@@ -41,10 +42,15 @@
       "country": "US",
       "cluster": "boston",
       "center": {
-        "lat": 42.3601,
-        "lng": -71.0942
+        "lat": 42.35982,
+        "lng": -71.09211
       },
-      "status": "coming_soon"
+      "status": "coming_soon",
+      "coverImage": "campuses/mit/media/cover.jpg",
+      "manifestUrl": null,
+      "manifestVersion": null,
+      "languages": [],
+      "stats": null
     },
     {
       "id": "stanford",
@@ -52,12 +58,17 @@
       "shortName": "Stanford",
       "city": "Stanford, CA",
       "country": "US",
-      "cluster": "bay-area",
+      "cluster": "california",
       "center": {
-        "lat": 37.4275,
-        "lng": -122.1697
+        "lat": 37.42747,
+        "lng": -122.16965
       },
-      "status": "coming_soon"
+      "status": "coming_soon",
+      "coverImage": "campuses/stanford/media/cover.jpg",
+      "manifestUrl": null,
+      "manifestVersion": null,
+      "languages": [],
+      "stats": null
     },
     {
       "id": "yale",
@@ -65,12 +76,17 @@
       "shortName": "Yale",
       "city": "New Haven, CT",
       "country": "US",
-      "cluster": "northeast",
+      "cluster": "nyc-philly",
       "center": {
         "lat": 41.3163,
         "lng": -72.9223
       },
-      "status": "coming_soon"
+      "status": "coming_soon",
+      "coverImage": "campuses/yale/media/cover.jpg",
+      "manifestUrl": null,
+      "manifestVersion": null,
+      "languages": [],
+      "stats": null
     }
   ]
 }
