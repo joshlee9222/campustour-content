@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "campusId": "mit",
+  "version": 1,
+  "baseUrl": "campuses/mit/",
+  "center": {
+    "lat": 42.3597,
+    "lng": -71.0905
+  },
+  "mapBounds": {
+    "ne": {
+      "lat": 42.3633,
+      "lng": -71.0854
+    },
+    "sw": {
+      "lat": 42.356,
+      "lng": -71.0956
+    }
+  },
+  "route": {
+    "distanceMeters": 1900,
+    "estimatedMinutes": {
+      "min": 45,
+      "max": 60
+    },
+    "path": [
+      [
+        42.35706,
+        -71.09242
+      ],
+      [
+        42.358,
+        -71.0928
+      ],
+      [
+        42.35915,
+        -71.09338
+      ],
+      [
+        42.3591,
+        -71.09402
+      ],
+      [
+        42.35826,
+        -71.09458
+      ],
+      [
+        42.3586,
+        -71.0933
+      ],
+      [
+        42.35879,
+        -71.09148
+      ],
+      [
+        42.3595,
+        -71.09
+      ],
+      [
+        42.3599,
+        -71.08905
+      ],
+      [
+        42.36046,
+        -71.08732
+      ],
+      [
+        42.36198,
+        -71.08642
+      ],
+      [
+        42.36228,
+        -71.09007
+      ],
+      [
+        42.36148,
+        -71.0907
+      ]
+    ]
+  },
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "contentUrl": "content/en.json",
+      "default": true
+    }
+  ],
+  "stops": [
+    {
+      "id": "harvard-bridge",
+      "order": 1,
+      "coordinate": {
+        "lat": 42.35706,
+        "lng": -71.09242
+      },
+      "triggerRadiusMeters": 20,
+      "exitRadiusMeters": 35,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": true,
+      "images": [
+        {
+          "file": "media/images/harvard-bridge-1.jpg",
+          "captionId": "harvard-bridge-1",
+          "credit": "4300streetcar / Wikimedia Commons, CC BY 4.0"
+        },
+        {
+          "file": "media/images/harvard-bridge-2.jpg",
+          "captionId": "harvard-bridge-2",
+          "credit": "Schwerdf / Wikimedia Commons, CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "lobby-7",
+      "order": 2,
+      "coordinate": {
+        "lat": 42.35915,
+        "lng": -71.09338
+      },
+      "triggerRadiusMeters": 18,
+      "exitRadiusMeters": 32,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/lobby-7-1.jpg",
+          "captionId": "lobby-7-1",
+          "credit": "Beyond My Ken / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "file": "media/images/lobby-7-2.jpg",
+          "captionId": "lobby-7-2",
+          "credit": "Madcoverboy / Wikimedia Commons, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "alchemist",
+      "order": 3,
+      "coordinate": {
+        "lat": 42.3591,
+        "lng": -71.09402
+      },
+      "triggerRadiusMeters": 15,
+      "exitRadiusMeters": 28,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/alchemist-1.jpg",
+          "captionId": "alchemist-1",
+          "credit": "Gunnar Klack / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "file": "media/images/alchemist-2.jpg",
+          "captionId": "alchemist-2",
+          "credit": "namlhots (Flickr) / Wikimedia Commons, CC BY-SA 2.0"
+        }
+      ]
+    },
+    {
+      "id": "kresge-chapel",
+      "order": 4,
+      "coordinate": {
+        "lat": 42.35826,
+        "lng": -71.09458
+      },
+      "triggerRadiusMeters": 20,
+      "exitRadiusMeters": 35,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/kresge-chapel-1.jpg",
+          "captionId": "kresge-chapel-1",
+          "credit": "Beyond My Ken / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "file": "media/images/kresge-chapel-2.jpg",
+          "captionId": "kresge-chapel-2",
+          "credit": "Daderot / Wikimedia Commons, CC BY-SA 3.0"
+        }
+      ]
+    },
+    {
+      "id": "killian-court",
+      "order": 5,
+      "coordinate": {
+        "lat": 42.35879,
+        "lng": -71.09148
+      },
+      "triggerRadiusMeters": 25,
+      "exitRadiusMeters": 40,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": true,
+      "images": [
+        {
+          "file": "media/images/killian-court-1.jpg",
+          "captionId": "killian-court-1",
+          "credit": "John Phelan / Wikimedia Commons, CC BY 3.0"
+        },
+        {
+          "file": "media/images/killian-court-2.jpg",
+          "captionId": "killian-court-2",
+          "credit": "Beyond My Ken / Wikimedia Commons, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mcdermott-court",
+      "order": 6,
+      "coordinate": {
+        "lat": 42.3599,
+        "lng": -71.08905
+      },
+      "triggerRadiusMeters": 20,
+      "exitRadiusMeters": 35,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/mcdermott-court-1.jpg",
+          "captionId": "mcdermott-court-1",
+          "credit": "Alacoolwiki / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "file": "media/images/mcdermott-court-2.jpg",
+          "captionId": "mcdermott-court-2",
+          "credit": "Rizka / Wikimedia Commons, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "media-lab",
+      "order": 7,
+      "coordinate": {
+        "lat": 42.36046,
+        "lng": -71.08732
+      },
+      "triggerRadiusMeters": 18,
+      "exitRadiusMeters": 32,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/media-lab-1.jpg",
+          "captionId": "media-lab-1",
+          "credit": "ajay_suresh / Wikimedia Commons, CC BY 4.0"
+        },
+        {
+          "file": "media/images/media-lab-2.jpg",
+          "captionId": "media-lab-2",
+          "credit": "Kenneth C. Zirkel / Wikimedia Commons, CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "mit-museum",
+      "order": 8,
+      "coordinate": {
+        "lat": 42.36198,
+        "lng": -71.08642
+      },
+      "triggerRadiusMeters": 15,
+      "exitRadiusMeters": 28,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/mit-museum-1.jpg",
+          "captionId": "mit-museum-1",
+          "credit": "Spaghettifier / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "file": "media/images/mit-museum-2.jpg",
+          "captionId": "mit-museum-2",
+          "credit": "S5A-0043 / Wikimedia Commons, CC BY 4.0"
+        }
+      ]
+    },
+    {
+      "id": "collier-memorial",
+      "order": 9,
+      "coordinate": {
+        "lat": 42.36228,
+        "lng": -71.09007
+      },
+      "triggerRadiusMeters": 14,
+      "exitRadiusMeters": 26,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/collier-memorial-1.jpg",
+          "captionId": "collier-memorial-1",
+          "credit": "Peacearth / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "file": "media/images/collier-memorial-2.jpg",
+          "captionId": "collier-memorial-2",
+          "credit": "Peacearth / Wikimedia Commons, CC BY-SA 4.0"
+        }
+      ]
+    },
+    {
+      "id": "stata-center",
+      "order": 10,
+      "coordinate": {
+        "lat": 42.36148,
+        "lng": -71.0907
+      },
+      "triggerRadiusMeters": 20,
+      "exitRadiusMeters": 35,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": true,
+      "images": [
+        {
+          "file": "media/images/stata-center-1.jpg",
+          "captionId": "stata-center-1",
+          "credit": "Rhododendrites / Wikimedia Commons, CC BY-SA 4.0"
+        },
+        {
+          "file": "media/images/stata-center-2.jpg",
+          "captionId": "stata-center-2",
+          "credit": "Tony Webster / Wikimedia Commons, CC BY 2.0"
+        }
+      ]
+    }
+  ]
+}

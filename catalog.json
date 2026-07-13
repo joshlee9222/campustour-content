@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-13T02:19:10Z",
+  "updatedAt": "2026-07-13T03:20:49Z",
   "campuses": [
     {
       "id": "harvard",
@@ -41,16 +41,28 @@
       "city": "Cambridge, MA",
       "country": "US",
       "cluster": "boston",
+      "status": "available",
       "center": {
-        "lat": 42.35982,
-        "lng": -71.09211
+        "lat": 42.3597,
+        "lng": -71.0905
       },
-      "status": "coming_soon",
-      "coverImage": "campuses/mit/media/cover.jpg",
-      "manifestUrl": null,
-      "manifestVersion": null,
-      "languages": [],
-      "stats": null
+      "coverImage": "media/cover.jpg",
+      "manifestUrl": "campuses/mit/manifest.json",
+      "manifestVersion": 1,
+      "languages": [
+        "en"
+      ],
+      "stats": {
+        "stopCount": 10,
+        "highlightCount": 5,
+        "routeDistanceMeters": 1900,
+        "estimatedMinutes": {
+          "min": 45,
+          "max": 60
+        },
+        "totalAudioSeconds": 1008,
+        "downloadSizeMB": 14
+      }
     },
     {
       "id": "stanford",

@@ -1,0 +1,27 @@
+{
+  "campusId": "mit",
+  "description": "Wikimedia Commons source mapping for image files referenced by manifest.json. Fetched by scripts/content/fetch_images.py. Licenses verified 2026-07-12; credits live in manifest.json per image.",
+  "images": {
+    "media/cover.jpg": "MIT Killian Court.jpg",
+    "media/images/harvard-bridge-1.jpg": "Harvard Bridge from Boston October 2024.jpg",
+    "media/images/harvard-bridge-2.jpg": "Terminal smoot mark on Harvard Bridge, Boston 2024-07-15.jpg",
+    "media/images/lobby-7-1.jpg": "2017 Rogers Building (MIT Building 7), 77 Massachusetts Avenue, Cambridge, Massachusetts.jpg",
+    "media/images/lobby-7-2.jpg": "MIT Lobby 7.jpg",
+    "media/images/alchemist-1.jpg": "MIT-Stratton-Student-Center-Massachusetts-Institute-of-Technology-Campus-Cambridge-Massachusetts-Eduardo-Catalano-04-2014.jpg",
+    "media/images/alchemist-2.jpg": "MIT Hacks - The Alchemist gazes at MIT Building 7.jpg",
+    "media/images/kresge-chapel-1.jpg": "2017 Kresge Auditorium (MIT Building W16), 48 Massachusetts Avenue, Cambridge, Massachusetts 1 front1.jpg",
+    "media/images/kresge-chapel-2.jpg": "MIT Chapel, Cambridge, Massachusetts - exterior.JPG",
+    "media/images/killian-court-1.jpg": "MIT Building 10 and the Great Dome, Cambridge MA.jpg",
+    "media/images/killian-court-2.jpg": "2017 Maclaurin Buildings (MIT Building 10) and Great Dome.jpg",
+    "media/images/mcdermott-court-1.jpg": "MIT Building 54 (Green Building).jpg",
+    "media/images/mcdermott-court-2.jpg": "La Grande Voile in the snow.jpg",
+    "media/images/media-lab-1.jpg": "MIT Media Lab (54959750947).jpg",
+    "media/images/media-lab-2.jpg": "MIT Building E14.jpg",
+    "media/images/mit-museum-1.jpg": "MIT Museum new entrance.jpg",
+    "media/images/mit-museum-2.jpg": "(USA-Massachusetts) MIT Museum Entrance 2024-06-11.jpg",
+    "media/images/collier-memorial-1.jpg": "Sean Collier Memorial Across Vassar Street.jpg",
+    "media/images/collier-memorial-2.jpg": "Sean Collier Memorial 02.jpg",
+    "media/images/stata-center-1.jpg": "Stata Center (05689p)2.jpg",
+    "media/images/stata-center-2.jpg": "Ray and Maria Stata Center - MIT, Cambridge (16868722144).jpg"
+  }
+}

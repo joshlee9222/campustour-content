@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "campusId": "mit",
+  "language": "en",
+  "version": 1,
+  "campus": {
+    "name": "Massachusetts Institute of Technology",
+    "tagline": "Mind and hand: America's engine of invention, founded 1861",
+    "description": "Cross a bridge measured in one student's body lengths, then walk a campus where police cars appear on domes, a chapel glows from a moat, and the future gets demoed daily. About 10 stops, 45 to 60 minutes at an easy pace."
+  },
+  "stops": {
+    "harvard-bridge": {
+      "title": "Harvard Bridge & the Smoot Marks",
+      "transcript": "Welcome to MIT — which begins, fittingly, with a measurement. The bridge carrying Massachusetts Avenue across the Charles River is the Harvard Bridge, opened in 1891 and named for John Harvard, even though it delivers you straight to MIT's front door. Engineers put its length at 2,164.8 feet. MIT knows better: the bridge is exactly 364.4 smoots, plus or minus one ear. In October 1958, pledges of the Lambda Chi Alpha fraternity measured it using their shortest new member, Oliver Smoot — all five feet seven inches of him. He lay down on the bridge, they marked his position in paint, and he stood up and lay down again, over and over, until he was so tired his brothers simply carried him from mark to mark. Painted graduations every ten smoots still stripe the walkway, repainted by fraternity pledges ever since. When the state rebuilt the bridge in the 1980s, Cambridge police asked that the marks be preserved — officers had been using them for years to pinpoint accidents in their reports. The renovators went one better: they scored the new sidewalk in five-foot-seven-inch segments instead of the standard six feet.",
+      "audio": {
+        "file": "media/audio/en/harvard-bridge.mp3",
+        "durationSeconds": 78
+      },
+      "insider": {
+        "transcript": "The smoot refused to stay a college joke. Oliver Smoot graduated in 1962 and built a career in — what else — standards, rising to chairman of the American National Standards Institute in 2001, then president of the International Organization for Standardization, the body that oversees the world's technical standards. The man who was once a unit ended up running the units. And in 2011 the smoot went digital: Google Earth and Google's calculator both began accepting it as a unit of length, and the American Heritage Dictionary added it the same year. Try it tonight — measure your hometown in smoots.",
+        "audio": {
+          "file": "media/audio/en/harvard-bridge.insider.mp3",
+          "durationSeconds": 39
+        }
+      },
+      "transition": {
+        "transcript": "When you're ready, follow Massachusetts Avenue away from the river, about a three-minute walk. The grand columned entrance marked 77 Massachusetts Avenue is our next stop — MIT's ceremonial front door.",
+        "audio": {
+          "file": "media/audio/en/harvard-bridge.transition.mp3",
+          "durationSeconds": 14
+        }
+      },
+      "imageCaptions": {
+        "harvard-bridge-1": "The Harvard Bridge carries Massachusetts Avenue — and 364.4 smoots — across the Charles",
+        "harvard-bridge-2": "Smoot marks on the walkway, repainted by Lambda Chi Alpha pledges since 1958"
+      }
+    },
+    "lobby-7": {
+      "title": "77 Mass Ave, Lobby 7 & the Infinite Corridor",
+      "transcript": "The screen of columns rising over Massachusetts Avenue marks Number 77 — an address so iconic that MIT people use it as shorthand for the Institute itself. This is the Rogers Building, and inside its doors is Lobby 7, an entrance hall that soars a hundred feet up into the interior of the campus's smaller dome. Notice the four pedestals in the corners of the lobby: they were meant to carry grand neoclassical statues, and they remain empty to this day. Beyond the lobby begins the Infinite Corridor — 823 feet of hallway running dead straight through five connected buildings, the spine of the campus plan William Welles Bosworth drew up in 1913. Thousands of people funnel through it every day between classes. And twice a year, in mid-November and again in late January, the corridor earns a crowd of its own: the setting sun aligns precisely with its axis, and sunlight floods the entire length of the hall. Students named the phenomenon MIThenge, after Stonehenge. It was spotted and calculated in the mid-1970s, and spectators have gathered for the alignment ever since — a solar event, scheduled to the minute, indoors.",
+      "audio": {
+        "file": "media/audio/en/lobby-7.mp3",
+        "durationSeconds": 75
+      },
+      "transition": {
+        "transcript": "Next stop: a giant made of numbers, about a one-minute walk. Cross Massachusetts Avenue at the crosswalk and head for the white seated figure on the Student Center lawn.",
+        "audio": {
+          "file": "media/audio/en/lobby-7.transition.mp3",
+          "durationSeconds": 11
+        }
+      },
+      "imageCaptions": {
+        "lobby-7-1": "The columned entrance at 77 Massachusetts Avenue, MIT's ceremonial front door",
+        "lobby-7-2": "Lobby 7's hundred-foot rotunda, gateway to the Infinite Corridor"
+      }
+    },
+    "alchemist": {
+      "title": "The Alchemist",
+      "transcript": "The white figure seated on the Student Center lawn is the Alchemist, by the Spanish sculptor Jaume Plensa — a human form with no body at all. Its skin is a lattice of stainless-steel numbers and mathematical symbols, painted white, welded into the shape of a giant sitting with knees drawn up, head bowed in thought. Look closely and the digits start to resolve: sixes and deltas appear again and again, as if a calculation were mid-thought. Stand at the right angle and you can see clear through the figure to the sky; find the opening at the base and you can step inside it, into a hollow mind built of mathematics. Plensa called the work an homage to the researchers and scientists of MIT. It arrived in 2010, commissioned by an anonymous alumnus for the Institute's 150th anniversary, and it was supposed to stay only a year. The campus had other ideas. The sculpture became so beloved that its donor let it stay, and MIT formally acquired it in 2014 — a temporary visitor turned permanent thinker, facing the front door of the Institute it celebrates.",
+      "audio": {
+        "file": "media/audio/en/alchemist.mp3",
+        "durationSeconds": 71
+      },
+      "transition": {
+        "transcript": "Next: a matched pair of modernist landmarks, about a one-minute walk. Head past the Student Center to the open lawn with a low copper-domed auditorium and a round brick chapel.",
+        "audio": {
+          "file": "media/audio/en/alchemist.transition.mp3",
+          "durationSeconds": 12
+        }
+      },
+      "imageCaptions": {
+        "alchemist-1": "Jaume Plensa's Alchemist (2010), a seated figure built from numbers and symbols",
+        "alchemist-2": "The hollow interior — visitors can step inside the sculpture's lattice of digits"
+      }
+    },
+    "kresge-chapel": {
+      "title": "Kresge Auditorium & the MIT Chapel",
+      "transcript": "Two buildings, one architect, one year. In 1955, MIT dedicated both Kresge Auditorium and the MIT Chapel, a modernist pair by the Finnish-American architect Eero Saarinen. The auditorium's sweeping roof is exactly one-eighth of a sphere: a thin concrete shell, proportionally thinner than an eggshell, rising fifty feet yet touching the earth at only three points. Inside is a 1,226-seat concert hall with no conventional ceiling — sound is shaped by free-hanging acoustic clouds suspended over the audience. The building is named for Sebastian Kresge, the dime-store magnate whose foundation funded it. Across the lawn, Saarinen answered his own curve with a cylinder: the chapel, a windowless drum of brick fifty feet across, standing in a shallow moat and crowned by Theodore Roszak's slender aluminum spire. Step inside if it's open. Light falls from a single skylight onto the altar, shimmering down Harry Bertoia's floating metal screen, while low arches at the base catch reflections off the moat outside, sending ripples of waterlight up the curved brick walls. It is non-denominational by design — a quiet room for everyone, built by an engineer's school with an artist's touch.",
+      "audio": {
+        "file": "media/audio/en/kresge-chapel.mp3",
+        "durationSeconds": 83
+      },
+      "transition": {
+        "transcript": "Next: the heart of the campus, about a three-minute walk. Recross Massachusetts Avenue and make your way to the great lawn that opens toward the river, beneath the Great Dome.",
+        "audio": {
+          "file": "media/audio/en/kresge-chapel.transition.mp3",
+          "durationSeconds": 11
+        }
+      },
+      "imageCaptions": {
+        "kresge-chapel-1": "Kresge Auditorium's thin-shell dome — one-eighth of a sphere on three points",
+        "kresge-chapel-2": "The MIT Chapel, Saarinen's windowless brick cylinder in its moat"
+      }
+    },
+    "killian-court": {
+      "title": "Killian Court & the Great Dome",
+      "transcript": "This is Killian Court, the great lawn MIT turns toward the water — designed to face the river and the Boston skyline, a campus that opens outward instead of walling itself in. MIT actually began on the other side of that river, in Boston's Back Bay, in 1861. In 1916 the Institute moved here to a brand-new campus nicknamed the New Technology, and the crossing was pure theater: MIT's charter came over the Charles aboard the Bucentaur, a ceremonial barge built for the occasion. The money behind the limestone came largely from a mystery donor known only as Mr. Smith — revealed in 1920 to be George Eastman of Kodak. The surrounding Maclaurin Buildings, by architect William Welles Bosworth, carry the names of Aristotle, Newton, Darwin, and Copernicus in their friezes. And above Building 10 rises the Great Dome, Bosworth's adaptation — by way of Columbia's Low Library — of the Pantheon in Rome. Students call it the Center of the Universe. Every spring, the court fills with chairs for commencement. Bosworth wanted a three-story statue of Minerva at the center of it all; no one ever funded the goddess.",
+      "audio": {
+        "file": "media/audio/en/killian-court.mp3",
+        "durationSeconds": 77
+      },
+      "insider": {
+        "transcript": "The Great Dome is also MIT's most famous stage for hacks — the Institute's tradition of elaborate, anonymous pranks. In May 1994, Cambridge woke to a campus police cruiser parked on top of the dome: a gutted Chevrolet Cavalier painted to match the MIT police fleet, lights flashing, a uniformed dummy at the wheel with coffee and a box of donuts, license plate reading IHTFP. In 2009, a half-scale Apollo Lunar Module landed up there for the fortieth anniversary of Apollo; in 2003, a full-size Wright Flyer marked a century of powered flight. Hackers follow their own code of ethics — installations often come with engineering drawings so crews can remove them safely.",
+        "audio": {
+          "file": "media/audio/en/killian-court.insider.mp3",
+          "durationSeconds": 46
+        }
+      },
+      "transition": {
+        "transcript": "Next: a skyscraper with a wind problem, about a four-minute walk. Head east across the campus to the courtyard with the tall concrete tower and the huge black steel sculpture.",
+        "audio": {
+          "file": "media/audio/en/killian-court.transition.mp3",
+          "durationSeconds": 11
+        }
+      },
+      "imageCaptions": {
+        "killian-court-1": "The Great Dome above Building 10, seen across Killian Court",
+        "killian-court-2": "The Maclaurin Buildings' friezes carry the names of Aristotle, Newton, and Darwin"
+      }
+    },
+    "mcdermott-court": {
+      "title": "McDermott Court: the Green Building & the Big Sail",
+      "transcript": "The concrete tower here is the Green Building, its shape the story of a rule cleverly bent. When I. M. Pei — MIT class of 1940 — designed a tower for his alma mater in the early 1960s, Cambridge's regulations limited how many floors he could stack. So the building went up on stilts: the first occupied floor hovers about thirty feet above the ground, letting eighteen floors read as a twenty-one-story, 277-foot tower. From its completion in 1964 until 2019, it was the tallest building in Cambridge. It houses MIT's earth, atmospheric, and planetary scientists. It also brought a famous flaw: wind. Gusts channeled around the base were sometimes strong enough that people simply could not get the doors open. Campus legend says the black steel sculpture nearby was installed as a windbreak. That's La Grande Voile — the Big Sail — by Alexander Calder: thirty-three tons of steel, fabricated in France and installed here in 1966, a gift of Mr. and Mrs. Eugene McDermott, for whom the court is named. As for the legend? In 2013, researchers ran the fluid dynamics: the sail stands too far away to tame the wind. It's just art, doing what art does.",
+      "audio": {
+        "file": "media/audio/en/mcdermott-court.mp3",
+        "durationSeconds": 83
+      },
+      "transition": {
+        "transcript": "Next: the place where the future gets demoed, about a two-minute walk. Head toward Amherst Street and look for a crisp glass-and-metal building — the MIT Media Lab.",
+        "audio": {
+          "file": "media/audio/en/mcdermott-court.transition.mp3",
+          "durationSeconds": 10
+        }
+      },
+      "imageCaptions": {
+        "mcdermott-court-1": "The Green Building, I. M. Pei's 1964 tower — tallest in Cambridge for 55 years",
+        "mcdermott-court-2": "Alexander Calder's La Grande Voile (The Big Sail), installed 1966"
+      }
+    },
+    "media-lab": {
+      "title": "MIT Media Lab",
+      "transcript": "In 1985, Nicholas Negroponte and former MIT president Jerome Wiesner founded a lab dedicated to inventing the future of everyday life — and it adopted a credo that flipped academia's publish or perish on its head: demo or die. Don't just write the paper; build the thing and show it working. The results are probably in your pocket or your living room. The electronic ink that powers the Kindle came out of Media Lab research. So did Guitar Hero, created by the Lab spinoff Harmonix. So did Scratch, the programming language that has taught millions of children to code, and LEGO Mindstorms robotics kits, and the One Laptop per Child project. The glass building before you, E14, opened in 2009 and was designed by the Pritzker Prize-winning Japanese architect Fumihiko Maki. Its transparency is the point: walls of glass put research on display, inside and out, for a lab that mixes technology, art, science, and design and calls itself antidisciplinary. More than twenty research groups work here. And in 2014, director Joi Ito updated the old credo to deploy or die — don't just demo the future, ship it.",
+      "audio": {
+        "file": "media/audio/en/media-lab.mp3",
+        "durationSeconds": 77
+      },
+      "transition": {
+        "transcript": "Next: a museum for all of this, about a four-minute walk. Follow the streets toward Kendall Square and the glass tower at 314 Main Street, home of the MIT Museum.",
+        "audio": {
+          "file": "media/audio/en/media-lab.transition.mp3",
+          "durationSeconds": 12
+        }
+      },
+      "imageCaptions": {
+        "media-lab-1": "Building E14, Fumihiko Maki's glass home for the Media Lab, opened 2009",
+        "media-lab-2": "Glass walls put the Lab's research on display — transparency by design"
+      }
+    },
+    "mit-museum": {
+      "title": "MIT Museum",
+      "transcript": "Kendall Square, sometimes called the most innovative square mile on the planet, is where MIT meets the marketplace — and since 2022, it's where MIT shows itself to the world. The MIT Museum, founded in 1971, moved here to the Gambrill Center at 314 Main Street and reopened in October 2022 with fifty-six thousand square feet across three floors, steps from the subway. Its stated mission is to turn MIT inside out — to put the Institute's research, its history, and its obsessions on public view. The collections run to roughly one and a half million objects. Among them: the largest collection of holograms in the world, some eighteen hundred of them; the strobe photographs of Harold Doc Edgerton, who froze motion too fast for any eye to see; and Claude Shannon's mechanical mouse, a machine that learned to solve a maze decades before anyone said artificial intelligence. Look for the kinetic sculptures of artist Arthur Ganson, whose gears and wire contraptions have delighted visitors for years. If the tour so far has been MIT's exterior, this building is the Institute with its drawers pulled open.",
+      "audio": {
+        "file": "media/audio/en/mit-museum.mp3",
+        "durationSeconds": 74
+      },
+      "transition": {
+        "transcript": "Our next stop is a memorial, and it deserves a quieter frame of mind. Walk back along Main Street toward the campus, about five minutes, to the stone vault at the corner near Vassar Street.",
+        "audio": {
+          "file": "media/audio/en/mit-museum.transition.mp3",
+          "durationSeconds": 11
+        }
+      },
+      "imageCaptions": {
+        "mit-museum-1": "The MIT Museum at 314 Main Street, Kendall Square, reopened October 2022",
+        "mit-museum-2": "Galleries hold holograms, strobe photography, and Shannon's maze-solving mouse"
+      }
+    },
+    "collier-memorial": {
+      "title": "Sean Collier Memorial",
+      "transcript": "On the evening of April 18, 2013 — three days after the Boston Marathon bombing — MIT Police Officer Sean Collier was ambushed and killed in his patrol car near this spot by the men responsible for the bombing. He was a young officer, deeply loved on this campus. The memorial that stands here was dedicated two years later, on April 29, 2015. Its designer, J. Meejin Yoon, then head of MIT's architecture department, shaped it as five granite walls radiating outward like the fingers of an open hand, meeting overhead in a shallow five-way vault. It is built from thirty-two blocks of solid granite, cut so precisely that the vault stands with no mortar at all — each stone held in place by compression alone, engineered with MIT professor John Ochsendorf and his students. Mind and hand, MIT's motto, made literal. At night, lights set into the ground trace the pattern of the stars as they stood over Cambridge on the night of April 18, 2013. Carved in the stone: In the line of duty. Sean Collier. April 18, 2013. And the words of his brother: Live long like he would. Big hearts, big smiles, big service, all love.",
+      "audio": {
+        "file": "media/audio/en/collier-memorial.mp3",
+        "durationSeconds": 78
+      },
+      "transition": {
+        "transcript": "Take whatever time you need here. When you're ready, our final stop is about a one-minute walk: the tumbling metal-and-brick building rising just beside the memorial.",
+        "audio": {
+          "file": "media/audio/en/collier-memorial.transition.mp3",
+          "durationSeconds": 10
+        }
+      },
+      "imageCaptions": {
+        "collier-memorial-1": "The Sean Collier Memorial: 32 granite blocks forming a five-way vault, dedicated 2015",
+        "collier-memorial-2": "Five radiating walls, shaped like the fingers of an open hand"
+      }
+    },
+    "stata-center": {
+      "title": "Ray and Maria Stata Center",
+      "transcript": "There is no polite way to describe this building, and that's the idea. The Ray and Maria Stata Center, opened in 2004 and designed by Frank Gehry, is 430,000 square feet of tilting towers, colliding walls, and metal that seems caught mid-avalanche. One Boston critic wrote that its columns tilt at scary angles and its walls teeter, swerve, and collide — others have simply said Dr. Seuss. Inside works some of the most consequential science on Earth: MIT's Computer Science and Artificial Intelligence Laboratory, the Laboratory for Information and Decision Systems, and the department of linguistics and philosophy — Noam Chomsky and World Wide Web inventor Tim Berners-Lee have both had offices here, and one tower is named for Bill Gates, who gave twenty million dollars. The building's early years were rocky: in 2007, MIT sued Gehry's firm and the builders over leaks, cracks, and mold, a suit settled in 2010. But ask MIT people about this ground and they'll tell you the magic here is older than Gehry — because this is where Building 20 stood. That story is this tour's last secret. Thank you for walking MIT with us.",
+      "audio": {
+        "file": "media/audio/en/stata-center.mp3",
+        "durationSeconds": 74
+      },
+      "insider": {
+        "transcript": "Building 20 went up in 1943 — designed in less than an afternoon, built in months of wartime plywood and timber — to house the Radiation Laboratory, whose radar work helped win World War Two. It was meant to be demolished when the war ended. It stood for fifty-five years. Because nobody cared about the building, its occupants could knock holes in the walls with a screwdriver, and risky ideas flourished: Noam Chomsky rewrote linguistics here, Amar Bose developed his speakers, the Tech Model Railroad Club planted the seed of hacker culture, and early prototypes for the gravitational-wave detector LIGO took shape. MIT threw the Plywood Palace a farewell party in 1998 and called it the Magic Incubator. A time capsule from that night waits inside the Stata Center, to be opened in 2053.",
+        "audio": {
+          "file": "media/audio/en/stata-center.insider.mp3",
+          "durationSeconds": 51
+        }
+      },
+      "imageCaptions": {
+        "stata-center-1": "Frank Gehry's Stata Center (2004), home of CSAIL — on the site of legendary Building 20",
+        "stata-center-2": "Tilting towers and colliding walls: deconstructivism at 32 Vassar Street"
+      }
+    }
+  }
+}

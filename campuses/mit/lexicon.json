@@ -1,0 +1,102 @@
+{
+  "campusId": "mit",
+  "description": "Pronunciation overrides fed to the TTS pipeline. Each entry: say = phonetic respelling substituted into transcripts (all-lowercase; real-word substitutions preferred); appearsIn = tracks currently containing the word (auto-computed from content/en.json — entries with an empty list are kept as guardrails for future script edits).",
+  "entries": {
+    "Kresge": {
+      "say": "krez ghee",
+      "appearsIn": [
+        "kresge-chapel.main"
+      ]
+    },
+    "Eero Saarinen": {
+      "say": "air oh sar in en",
+      "appearsIn": [
+        "kresge-chapel.main"
+      ]
+    },
+    "Saarinen": {
+      "say": "sar in en",
+      "appearsIn": [
+        "kresge-chapel.main"
+      ]
+    },
+    "Stata": {
+      "say": "stay tuh",
+      "appearsIn": [
+        "stata-center.main",
+        "stata-center.insider"
+      ]
+    },
+    "Gehry": {
+      "say": "gary",
+      "appearsIn": [
+        "stata-center.main"
+      ]
+    },
+    "Jaume Plensa": {
+      "say": "jow muh plen suh",
+      "appearsIn": [
+        "alchemist.main"
+      ]
+    },
+    "Plensa": {
+      "say": "plen suh",
+      "appearsIn": [
+        "alchemist.main"
+      ]
+    },
+    "Maclaurin": {
+      "say": "muh claw rin",
+      "appearsIn": [
+        "killian-court.main"
+      ]
+    },
+    "Bosworth": {
+      "say": "boz worth",
+      "appearsIn": [
+        "lobby-7.main",
+        "killian-court.main"
+      ]
+    },
+    "Wiesner": {
+      "say": "weez ner",
+      "appearsIn": [
+        "media-lab.main"
+      ]
+    },
+    "Negroponte": {
+      "say": "neg roh pon tee",
+      "appearsIn": [
+        "media-lab.main"
+      ]
+    },
+    "CSAIL": {
+      "say": "see sail",
+      "appearsIn": []
+    },
+    "La Grande Voile": {
+      "say": "lah grond vwahl",
+      "appearsIn": [
+        "mcdermott-court.main"
+      ]
+    },
+    "Calder": {
+      "say": "call der",
+      "appearsIn": [
+        "mcdermott-court.main"
+      ]
+    },
+    "MIThenge": {
+      "say": "em eye tee henge",
+      "appearsIn": [
+        "lobby-7.main"
+      ]
+    },
+    "Maki": {
+      "say": "mah kee",
+      "appearsIn": [
+        "media-lab.main"
+      ]
+    }
+  }
+}
