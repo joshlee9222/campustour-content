@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "campusId": "harvard",
+  "version": 1,
+  "baseUrl": "campuses/harvard/",
+  "center": {
+    "lat": 42.37444,
+    "lng": -71.11694
+  },
+  "mapBounds": {
+    "ne": {
+      "lat": 42.3768,
+      "lng": -71.1144
+    },
+    "sw": {
+      "lat": 42.3726,
+      "lng": -71.1193
+    }
+  },
+  "route": {
+    "distanceMeters": 1050,
+    "estimatedMinutes": {
+      "min": 35,
+      "max": 45
+    },
+    "path": [
+      [
+        42.37468,
+        -71.11849
+      ],
+      [
+        42.375,
+        -71.1183
+      ],
+      [
+        42.37526,
+        -71.11793
+      ],
+      [
+        42.3756,
+        -71.1176
+      ],
+      [
+        42.3761,
+        -71.117
+      ],
+      [
+        42.37599,
+        -71.11637
+      ],
+      [
+        42.3759,
+        -71.1156
+      ],
+      [
+        42.37564,
+        -71.11526
+      ],
+      [
+        42.375,
+        -71.1151
+      ],
+      [
+        42.37437,
+        -71.11575
+      ],
+      [
+        42.37411,
+        -71.11524
+      ],
+      [
+        42.3744,
+        -71.1159
+      ],
+      [
+        42.37465,
+        -71.11615
+      ],
+      [
+        42.3742,
+        -71.1164
+      ],
+      [
+        42.3739,
+        -71.1165
+      ],
+      [
+        42.3742,
+        -71.1169
+      ],
+      [
+        42.37447,
+        -71.11719
+      ],
+      [
+        42.3742,
+        -71.1176
+      ],
+      [
+        42.3738,
+        -71.118
+      ],
+      [
+        42.3733,
+        -71.11812
+      ]
+    ]
+  },
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "contentUrl": "content/en.json",
+      "default": true
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "contentUrl": "content/es.json",
+      "default": false
+    },
+    {
+      "code": "zh",
+      "name": "中文",
+      "contentUrl": "content/zh.json",
+      "default": false
+    }
+  ],
+  "stops": [
+    {
+      "id": "johnston-gate",
+      "order": 1,
+      "coordinate": {
+        "lat": 42.37468,
+        "lng": -71.11849
+      },
+      "triggerRadiusMeters": 20,
+      "exitRadiusMeters": 35,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/johnston-gate-1.jpg",
+          "captionId": "img1",
+          "credit": "Daderot, Public domain, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/johnston-gate-2.jpg",
+          "captionId": "img2",
+          "credit": "John Phelan, CC BY 3.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "holden-chapel",
+      "order": 2,
+      "coordinate": {
+        "lat": 42.37526,
+        "lng": -71.11793
+      },
+      "triggerRadiusMeters": 18,
+      "exitRadiusMeters": 30,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/holden-chapel-1.jpg",
+          "captionId": "img1",
+          "credit": "Daderot, CC BY-SA 3.0, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/holden-chapel-2.jpg",
+          "captionId": "img2",
+          "credit": "Daderot, CC0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "science-center-plaza",
+      "order": 3,
+      "coordinate": {
+        "lat": 42.37599,
+        "lng": -71.11637
+      },
+      "triggerRadiusMeters": 25,
+      "exitRadiusMeters": 40,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/science-center-plaza-1.jpg",
+          "captionId": "img1",
+          "credit": "Daderot, Public domain, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/science-center-plaza-2.jpg",
+          "captionId": "img2",
+          "credit": "Meihe Chen, CC BY-SA 4.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "memorial-hall",
+      "order": 4,
+      "coordinate": {
+        "lat": 42.37564,
+        "lng": -71.11526
+      },
+      "triggerRadiusMeters": 25,
+      "exitRadiusMeters": 40,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": true,
+      "images": [
+        {
+          "file": "media/images/memorial-hall-1.jpg",
+          "captionId": "img1",
+          "credit": "Daderot, CC BY-SA 3.0, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/memorial-hall-2.jpg",
+          "captionId": "img2",
+          "credit": "Bestbudbrian, CC BY-SA 4.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "sever-hall",
+      "order": 5,
+      "coordinate": {
+        "lat": 42.37437,
+        "lng": -71.11575
+      },
+      "triggerRadiusMeters": 15,
+      "exitRadiusMeters": 28,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/sever-hall-1.jpg",
+          "captionId": "img1",
+          "credit": "Daderot, CC BY-SA 3.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "emerson-hall",
+      "order": 6,
+      "coordinate": {
+        "lat": 42.37411,
+        "lng": -71.11524
+      },
+      "triggerRadiusMeters": 15,
+      "exitRadiusMeters": 28,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/emerson-hall-1.jpg",
+          "captionId": "img1",
+          "credit": "Andrevruas, CC BY-SA 3.0, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/emerson-hall-2.jpg",
+          "captionId": "img2",
+          "credit": "Chad Davis, CC BY 2.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "memorial-church",
+      "order": 7,
+      "coordinate": {
+        "lat": 42.37465,
+        "lng": -71.11615
+      },
+      "triggerRadiusMeters": 18,
+      "exitRadiusMeters": 32,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/memorial-church-1.jpg",
+          "captionId": "img1",
+          "credit": "Cornellrockey04, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/memorial-church-2.jpg",
+          "captionId": "img2",
+          "credit": "Jules Verne Times Two / julesvernex2.com, CC BY-SA 4.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "widener-library",
+      "order": 8,
+      "coordinate": {
+        "lat": 42.3739,
+        "lng": -71.1165
+      },
+      "triggerRadiusMeters": 20,
+      "exitRadiusMeters": 35,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": true,
+      "images": [
+        {
+          "file": "media/images/widener-library-1.jpg",
+          "captionId": "img1",
+          "credit": "Kenneth C. Zirkel, CC BY 4.0, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/widener-library-2.jpg",
+          "captionId": "img2",
+          "credit": "Phoebe Barghouty, CC BY-SA 3.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "john-harvard-statue",
+      "order": 9,
+      "coordinate": {
+        "lat": 42.37447,
+        "lng": -71.11719
+      },
+      "triggerRadiusMeters": 22,
+      "exitRadiusMeters": 38,
+      "tier": "free",
+      "isHighlight": true,
+      "hasInsider": true,
+      "images": [
+        {
+          "file": "media/images/john-harvard-statue-1.jpg",
+          "captionId": "img1",
+          "credit": "Jessica Williams, CC BY-SA 3.0, via Wikimedia Commons"
+        },
+        {
+          "file": "media/images/john-harvard-statue-2.jpg",
+          "captionId": "img2",
+          "credit": "Bostonian13, CC BY-SA 3.0, via Wikimedia Commons"
+        }
+      ]
+    },
+    {
+      "id": "wadsworth-house",
+      "order": 10,
+      "coordinate": {
+        "lat": 42.3733,
+        "lng": -71.11812
+      },
+      "triggerRadiusMeters": 18,
+      "exitRadiusMeters": 32,
+      "tier": "premium",
+      "isHighlight": false,
+      "hasInsider": false,
+      "images": [
+        {
+          "file": "media/images/wadsworth-house-1.jpg",
+          "captionId": "img1",
+          "credit": "Bostonian13, CC BY-SA 3.0, via Wikimedia Commons"
+        }
+      ]
+    }
+  ]
+}

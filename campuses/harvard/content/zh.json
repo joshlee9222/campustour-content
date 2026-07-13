@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "campusId": "harvard",
+  "language": "zh",
+  "version": 1,
+  "campus": {
+    "name": "哈佛大学",
+    "tagline": "美国最古老的大学，创办于1636年",
+    "description": "戴上耳机漫步哈佛庭院，听那些藏在砖石间的故事：一尊建立在三个谎言之上的雕像、一座因泰坦尼克号而诞生的图书馆、一道故意做旧的大门，还有宣布马歇尔计划的那片草坪。全程约10站，轻松步行35到50分钟。"
+  },
+  "stops": {
+    "johnston-gate": {
+      "title": "Johnston Gate",
+      "transcript": "欢迎来到哈佛。您面前这座红砖配铁艺的大门是 Johnston Gate，哈佛庭院的正门——不过说起来，它算是一件“漂亮的赝品”。这座门建于1889年，是哈佛庭院有史以来的第一座大门，在那之前的两百五十年里，庭院一直只围着一圈木栅栏。McKim, Mead and White 事务所的建筑师们希望这座崭新的大门能和周围的殖民时期老建筑融为一体，所以砖块特意用手工制作，再用木火烧制，让它看上去比实际年龄老上一百五十年。您可以找一找门上的哈佛盾徽，校训 Veritas——意思是“真理”——分别刻在三本翻开的书上。这座门是为了纪念芝加哥的 Samuel Johnston，1855届校友，由他的遗嘱出资修建。大门两侧的建筑倒是货真价实：一侧是建于1720年的马萨诸塞楼（Massachusetts Hall），哈佛现存最古老的建筑——John Adams、Samuel Adams 和 John Hancock 求学时都住过这里。今天，一年级新生就睡在它的顶层，正下方就是校长办公室。",
+      "audio": {
+        "file": "media/audio/zh/johnston-gate.mp3",
+        "durationSeconds": 96
+      },
+      "transition": {
+        "transcript": "下一站：Holden Chapel，步行大约1分钟。往庭院深处走，找一座山墙上有蓝金色纹章的乔治王朝风格小教堂。",
+        "audio": {
+          "file": "media/audio/zh/johnston-gate.transition.mp3",
+          "durationSeconds": 14
+        }
+      },
+      "imageCaptions": {
+        "img1": "Johnston Gate，建于1889年的哈佛庭院正门",
+        "img2": "大门的砖砌特意做旧，好与周围殖民时期的老建筑相配"
+      }
+    },
+    "holden-chapel": {
+      "title": "Holden Chapel",
+      "transcript": "这座带着华丽蓝金色纹章的乔治王朝风格小楼是 Holden Chapel，建成于1744年，是哈佛第三古老的建筑，由英格兰银行一位行长的遗孀 Holden 夫人捐赠四百英镑建成，她家族的纹章至今还装饰在山墙上。别被“教堂”这个词骗了：这座楼经历过好几种人生。1775年波士顿围城战期间，这里驻扎过 Washington 将军的部队。从1783年起，哈佛医学院的创始人 John Warren 把它当作解剖学讲堂和解剖室。这段历史在1999年真的“重见天日”：翻修工人在地下室挖出了医学院时期的人类遗骸，还有一只鞋、几颗纽扣，以及带有砷、汞和铅残留的碎玻璃管。如今这座小教堂的用途温和多了：它是哈佛 Holden 合唱团的排练场地，要是您经过的时间凑巧，还能听到歌声从这十八世纪的墙里飘出来。",
+      "audio": {
+        "file": "media/audio/zh/holden-chapel.mp3",
+        "durationSeconds": 80
+      },
+      "transition": {
+        "transcript": "下一站：科学中心广场，步行大约2分钟。朝庭院北边走，一直走到那片开阔的大广场，那里有一圈花岗岩巨石。",
+        "audio": {
+          "file": "media/audio/zh/holden-chapel.transition.mp3",
+          "durationSeconds": 14
+        }
+      },
+      "imageCaptions": {
+        "img1": "Holden Chapel，建成于1744年，山墙上是 Holden 家族纹章",
+        "img2": "蓝金色 Holden 家族纹章的细部"
+      }
+    },
+    "science-center-plaza": {
+      "title": "科学中心广场",
+      "transcript": "广场上这一圈巨石就是 Tanner Fountain——一座没有水池、没有池沿、有时甚至没有水的喷泉。159块花岗岩巨石排成直径约60英尺、也就是18米左右的圆环，让人想起新英格兰老农田里遍布的石块。从春天到秋天，细细的水雾笼罩在石头上方；到了冬天，喷泉改用学校供暖厂送来的蒸汽，所以哪怕下雪也照常运转。它由景观建筑师 Peter Walker 和蒸汽艺术家 Joan Brigham 在1984年创作，被视为“景观即艺术”的开创性作品，还获得过全国性的地标大奖。广场后面那座层层退台的混凝土建筑是科学中心，建于1970年代初，资金来自宝丽来相机发明人 Edwin Land 捐赠的一千二百五十万美元。校园传说坚持认为，这座楼的阶梯造型就是为了致敬他，特意设计得像一台早期的宝丽来相机。而它的建筑师、加泰罗尼亚设计师 Josep Lluís Sert 据说觉得这种说法很离谱——到死都在否认。",
+      "audio": {
+        "file": "media/audio/zh/science-center-plaza.mp3",
+        "durationSeconds": 95
+      },
+      "transition": {
+        "transcript": "下一站：Memorial Hall，步行大约2分钟。朝那座像大教堂一样、带着彩色塔楼的宏伟建筑走——您绝对不会错过它。",
+        "audio": {
+          "file": "media/audio/zh/science-center-plaza.transition.mp3",
+          "durationSeconds": 14
+        }
+      },
+      "imageCaptions": {
+        "img1": "Tanner Fountain 的159块花岗岩巨石，暖季喷雾，冬季喷蒸汽",
+        "img2": "科学中心广场，哈佛最有活力的聚会场所之一"
+      }
+    },
+    "memorial-hall": {
+      "title": "Memorial Hall",
+      "transcript": "这座建筑看着像哥特式大教堂，其实是一座战争纪念堂。Memorial Hall 建于1870年到1877年间，纪念在南北战争中为联邦一方阵亡的哈佛人——大厅的十字翼廊里，28块白色大理石碑上刻着136个名字。哈佛为南方邦联战死的校友被有意排除在外：这座建筑本身就是对联邦事业和废奴立场的宣言。设计出自校友 William Robert Ware 和 Henry Van Brunt 之手，方案在匿名竞赛中胜出，成为美国最壮观的盛期维多利亚哥特式建筑之一。里面的大厅叫 Annenberg Hall，曾经当了五十年的学生食堂——锤式木梁天花板、胡桃木护墙板加上彩色玻璃，学生们总爱拿它和霍格沃茨比。上面的塔楼也有自己的故事：1956年一场大火烧掉了塔楼的上半截，这座楼就这么“没了头”地站了四十年，直到1996年塔楼才终于重建。",
+      "audio": {
+        "file": "media/audio/zh/memorial-hall.mp3",
+        "durationSeconds": 83
+      },
+      "insider": {
+        "transcript": "有个细节游客通常不知道：Annenberg Hall，那个像霍格沃茨的食堂，只供一年级新生用餐——高年级学生是不在里面吃饭的。东翼还藏着 Sanders Theatre，一座1875年建成、能坐一千人的木结构剧场，Winston Churchill、Franklin Roosevelt 和 Martin Luther King Jr. 都登上过它的舞台。如果碰上对公众开放的活动，这几乎是近距离欣赏这座建筑内部工艺的少数机会之一。",
+        "audio": {
+          "file": "media/audio/zh/memorial-hall.insider.mp3",
+          "durationSeconds": 40
+        }
+      },
+      "transition": {
+        "transcript": "下一站：Sever Hall，步行大约2分钟。往回走进庭院，找那座带着深深拱形入口、线条圆润的红砖建筑。",
+        "audio": {
+          "file": "media/audio/zh/memorial-hall.transition.mp3",
+          "durationSeconds": 13
+        }
+      },
+      "imageCaptions": {
+        "img1": "Memorial Hall 的盛期维多利亚哥特式立面和重建后的塔楼",
+        "img2": "Annenberg Hall，学生们爱拿来和霍格沃茨相比的食堂"
+      }
+    },
+    "sever-hall": {
+      "title": "Sever Hall",
+      "transcript": "您面前这座线条圆润的红砖建筑是 Sever Hall，1880年建成，出自 Henry Hobson Richardson 之手——他就是波士顿三一教堂的建筑师——这座楼被视为他的杰作之一。整座楼用了大约130万块砖，模制砖样式多达六十来种：凑近看您会发现，那些装饰不是外贴的石雕，而是直接在砖上雕琢成形的。不过学生们带朋友来这儿，真正的原因藏在面向草坪的那个深拱门里。您贴近拱门一侧的砖墙站好，让朋友站到另一侧，隔着十来英尺远。对着墙轻声说话——朋友那边能听得一清二楚，就好像建筑本身在替您传话。这个“悄悄话拱门”是弧形砖砌带来的奇妙效果，是校园里人人喜爱的小秘密，而且免费体验。再送您一个实用小贴士：这座楼的名字念 SEE-ver，跟 fever 押韵——不是 SEV-er。本地人就靠这一个音节分辨谁是游客。",
+      "audio": {
+        "file": "media/audio/zh/sever-hall.mp3",
+        "durationSeconds": 85
+      },
+      "transition": {
+        "transcript": "下一站：Emerson Hall，步行只要1分钟。找那座柱子上方刻着一行铭文的红砖建筑。",
+        "audio": {
+          "file": "media/audio/zh/sever-hall.transition.mp3",
+          "durationSeconds": 10
+        }
+      },
+      "imageCaptions": {
+        "img1": "Sever Hall，H.H. Richardson 1880年的杰作——“悄悄话拱门”就在这里"
+      }
+    },
+    "emerson-hall": {
+      "title": "Emerson Hall",
+      "transcript": "这里是 Emerson Hall，哈佛哲学系的所在地——William James、Josiah Royce 和 George Santayana 就是在这座楼里塑造了美国哲学。1905年落成时，它被誉为美国第一座专门为哲学而建的建筑，楼名是为了纪念 Ralph Waldo Emerson。请抬头看入口上方刻着的铭文，那里面藏着一个故事。校长 Charles Eliot 曾问 William James，这座楼上该刻什么字，James 提议用希腊哲学家 Protagoras 的名言：“人是万物的尺度。”雕刻工程在盖着帆布的脚手架后面进行——等帆布揭下来，James 才发现 Eliot 悄悄推翻了他的方案。石头上刻的是《圣经·诗篇》里的一句：“人算什么，你竟顾念他。”据说这是 Eliot 对哲学家们意味深长的回敬——一个永远悬在楼里众人头顶的问题。影迷可能还会认出这座楼：它在1970年的电影《爱情故事》里扮演了 Barrett Hall，那是哈佛有史以来第一部获准入校拍摄的电影。",
+      "audio": {
+        "file": "media/audio/zh/emerson-hall.mp3",
+        "durationSeconds": 86
+      },
+      "transition": {
+        "transcript": "下一站：纪念教堂，步行大约1到2分钟。朝大草坪边上、树梢之上那座白色尖塔走。",
+        "audio": {
+          "file": "media/audio/zh/emerson-hall.transition.mp3",
+          "durationSeconds": 11
+        }
+      },
+      "imageCaptions": {
+        "img1": "Emerson Hall，美国第一座专为哲学而建的建筑",
+        "img2": "校长 Eliot 瞒着 William James 换上的那行铭文"
+      }
+    },
+    "memorial-church": {
+      "title": "纪念教堂与三百周年剧场",
+      "transcript": "这座白色尖塔属于纪念教堂，也就是 Memorial Church，1932年停战纪念日落成，纪念在第一次世界大战中阵亡的哈佛人——教堂里的石壁上刻着373个名字。后来增补的二战名单中，有一个名字被标注为“敌方阵亡”：Adolf Sannwald，一位曾在哈佛求学的德国牧师，他庇护过犹太人，拒绝加入纳粹党，被强征到苏联前线后死在了那里。校方一度称把他列入名单是“有待更正的错误”。但这个名字始终没有被移除——如今，教堂反而自豪地讲述着他的故事。现在请转过身，看看教堂和对面那座柱廊图书馆之间的大草坪。这里是三百周年剧场（Tercentenary Theatre），得名于1936年哈佛建校三百周年的庆典。每年五月，数万把椅子摆满这片草地，举行毕业典礼——这项仪式哈佛从1642年一直延续到今天。1947年6月，就在这片草坪上，国务卿 George Marshall 站在教堂台阶上，用一场只有短短11分钟的演讲，宣布了重建战后欧洲的计划——后来以他的名字命名的马歇尔计划。",
+      "audio": {
+        "file": "media/audio/zh/memorial-church.mp3",
+        "durationSeconds": 102
+      },
+      "transition": {
+        "transcript": "下一站：怀德纳图书馆，步行大约1分钟。穿过草坪，朝那道气派的大台阶和一排巨大的石柱走去。",
+        "audio": {
+          "file": "media/audio/zh/memorial-church.transition.mp3",
+          "durationSeconds": 12
+        }
+      },
+      "imageCaptions": {
+        "img1": "纪念教堂，1932年停战纪念日落成",
+        "img2": "三百周年剧场，哈佛举行典礼的前草坪"
+      }
+    },
+    "widener-library": {
+      "title": "怀德纳图书馆（Widener Library）",
+      "transcript": "大台阶顶上这座建筑就是怀德纳图书馆，也就是 Widener Library——它的存在，要从泰坦尼克号说起。Harry Elkins Widener，1907届校友，是位痴迷藏书的年轻收藏家，1912年4月，他和父亲一起随船沉入大海。他的母亲 Eleanor 坐上救生艇幸存下来，后来她把这座图书馆赠给哈佛，纪念自己的儿子。他生前收藏的珍本书至今还安放在建筑的中心，在一间纪念室里，室内常年摆放着鲜花。怀德纳图书馆的规模从外面很难想象：大约350万册藏书，书架总长约57英里、差不多90公里，书库共有十层——据说这是美国最后一座用自承重砖石结构建造的大型图书馆，也就是说，书架本身也在帮着撑起这座楼。工程设计由 Julian Abele 主持，他是美国最早接受专业训练的黑人建筑师之一，后来还设计了杜克大学的校园。1969年，一名窃贼藏在馆里过夜，顺着绳子滑下去偷图书馆的《古腾堡圣经》——结果往上爬的时候从50英尺、大约15米的高处摔了下来，摔裂了颅骨。那部圣经安然无恙。",
+      "audio": {
+        "file": "media/audio/zh/widener-library.mp3",
+        "durationSeconds": 106
+      },
+      "insider": {
+        "transcript": "说说那个著名的校园传说：据说 Eleanor Widener 因为泰坦尼克号的阴影，要求每个哈佛学生都必须通过游泳测试。但哈佛自己的档案里找不到任何证据表明她提过这种要求。她真正提出的条件其实更苛刻：必须用她指定的建筑师——还要承诺图书馆的外观永远不得改动。游泳测试这件事，只能归进哈佛传说大全，就摆在“她给每餐都捐了冰淇淋”那条传说旁边。",
+        "audio": {
+          "file": "media/audio/zh/widener-library.insider.mp3",
+          "durationSeconds": 42
+        }
+      },
+      "transition": {
+        "transcript": "下一站：约翰·哈佛雕像，步行大约1分钟。朝庭院对面那座花岗岩建筑走，它前面有一尊坐着的铜像——通常周围会围着一小群人。",
+        "audio": {
+          "file": "media/audio/zh/widener-library.transition.mp3",
+          "durationSeconds": 16
+        }
+      },
+      "imageCaptions": {
+        "img1": "怀德纳图书馆的柱廊立面，俯瞰三百周年剧场",
+        "img2": "气派的大台阶，1915年以来的热门拍照点"
+      }
+    },
+    "john-harvard-statue": {
+      "title": "约翰·哈佛雕像",
+      "transcript": "白色花岗岩建筑前这尊坐着的铜像，就是约翰·哈佛雕像——校园里都管它叫“三个谎言的雕像”。基座上刻着：John Harvard，创始人，1638年。三个说法，个个都不对。第一，这根本不是 John Harvard 本人：他没有留下任何画像，所以1884年 Daniel Chester French——后来雕刻林肯纪念堂坐像的那位——铸造这尊像时，脸是照着一位在校学生的模样塑的。第二，John Harvard 并没有创办这所学院，创办者是马萨诸塞殖民地政府。第三，建校是在1636年，不是1638年。真实的 John Harvard 是一位病重的年轻牧师，他把自己的四百本藏书和一半遗产留给了这所新学院——殖民地为表感激，就用他的名字给学校命了名。您多半会看到游客排着队去摸雕像那只锃亮的左脚，说是能带来好运。告诉您一个秘密：这个“传统”是1990年代才被发明出来的——发明者正是导游们。不过几百万只手摸下来，那只鞋倒真被摸得金光闪闪。雕像后面的花岗岩建筑是 University Hall，1813年由 Charles Bulfinch 设计，他也是马萨诸塞州议会大厦的建筑师。",
+      "audio": {
+        "file": "media/audio/zh/john-harvard-statue.mp3",
+        "durationSeconds": 107
+      },
+      "insider": {
+        "transcript": "为什么游客摸那只著名的鞋时，哈佛学生会在旁边偷笑？校园传闻——学生报纸上记载得明明白白——说本科生们长年把雕像的那只脚当作深夜恶作剧的目标，而且是最不卫生的那种。摸不摸，完全由您自己决定。反正学生们基本不摸。",
+        "audio": {
+          "file": "media/audio/zh/john-harvard-statue.insider.mp3",
+          "durationSeconds": 28
+        }
+      },
+      "transition": {
+        "transcript": "最后一站：Wadsworth House，步行大约2分钟。朝庭院南缘走，找一栋紧挨着街边的黄色木板房。",
+        "audio": {
+          "file": "media/audio/zh/john-harvard-statue.transition.mp3",
+          "durationSeconds": 11
+        }
+      },
+      "imageCaptions": {
+        "img1": "约翰·哈佛雕像——“三个谎言的雕像”",
+        "img2": "University Hall，Charles Bulfinch 1813年的花岗岩地标"
+      }
+    },
+    "wadsworth-house": {
+      "title": "Wadsworth House",
+      "transcript": "这栋挤在哈佛广场喧闹街边的黄色殖民时期住宅是 Wadsworth House，建于1726年，最初是哈佛校长的住所——一个多世纪里先后住过九位校长，Ralph Waldo Emerson 求学时也曾住在这里。它所在的位置，正是哈佛第一座建筑的旧址。1775年7月，有整整两个星期，这栋房子是 George Washington 接掌大陆军后的第一个指挥部。但它最重要的故事被隐藏了几个世纪：十八世纪时，四位被奴役的人——Titus、Venus、Bilhah 和 Juba——作为两任哈佛校长的“财产”，在这栋房子里生活和劳作。2016年，哈佛在这里为一块刻着他们名字的纪念牌揭幕，民权运动领袖 John Lewis 出席了仪式。如今这栋房子里是负责筹办毕业典礼的办公室——作为旅程的终点再合适不过：将近三百年的美国历史，光荣与耻辱并存，都装在这一栋黄色小楼里。感谢您和我们一起走过哈佛。哈佛广场就在几步之外，那里有书店，也有咖啡馆。",
+      "audio": {
+        "file": "media/audio/zh/wadsworth-house.mp3",
+        "durationSeconds": 91
+      },
+      "imageCaptions": {
+        "img1": "Wadsworth House，建于1726年——Washington 的第一个指挥部，也是九位哈佛校长的住所"
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "campusId": "harvard",
+  "description": "Pronunciation overrides fed to the TTS pipeline (step 6). Each entry: say = phonetic respelling substituted into transcripts; appearsIn = tracks currently containing the word (auto-computed from content/en.json — entries with an empty list are kept as guardrails for future script edits).",
+  "entries": {
+    "Widener": {
+      "say": "why-duh-nur",
+      "appearsIn": [
+        "memorial-church.transition",
+        "widener-library.main",
+        "widener-library.insider"
+      ]
+    },
+    "Sever": {
+      "say": "SEE-ver",
+      "appearsIn": [
+        "memorial-hall.transition",
+        "sever-hall.main"
+      ]
+    },
+    "SEV-er": {
+      "say": "SEV-er",
+      "appearsIn": [
+        "sever-hall.main"
+      ]
+    },
+    "SEE-ver": {
+      "say": "SEE-ver",
+      "appearsIn": [
+        "sever-hall.main"
+      ]
+    },
+    "Bulfinch": {
+      "say": "BULL-finch",
+      "appearsIn": [
+        "john-harvard-statue.main"
+      ]
+    },
+    "Abele": {
+      "say": "able",
+      "appearsIn": [
+        "widener-library.main"
+      ]
+    },
+    "Johnston": {
+      "say": "JON-stun",
+      "appearsIn": [
+        "johnston-gate.main"
+      ]
+    },
+    "Holyoke": {
+      "say": "HOLE-yoke",
+      "appearsIn": []
+    },
+    "Houghton": {
+      "say": "HOH-tun",
+      "appearsIn": []
+    },
+    "Wadsworth": {
+      "say": "wadz-werth",
+      "appearsIn": [
+        "john-harvard-statue.transition",
+        "wadsworth-house.main"
+      ]
+    },
+    "Sannwald": {
+      "say": "ZAHN-vahlt",
+      "appearsIn": [
+        "memorial-church.main"
+      ]
+    },
+    "Josep Lluís Sert": {
+      "say": "josep louis sairt",
+      "appearsIn": [
+        "science-center-plaza.main"
+      ]
+    },
+    "Protagoras": {
+      "say": "pro-TAG-or-us",
+      "appearsIn": [
+        "emerson-hall.main"
+      ]
+    },
+    "Josiah Royce": {
+      "say": "joe-SIGH-uh royce",
+      "appearsIn": [
+        "emerson-hall.main"
+      ]
+    },
+    "Santayana": {
+      "say": "santa yana",
+      "appearsIn": [
+        "emerson-hall.main"
+      ]
+    },
+    "Tercentenary": {
+      "say": "tur-sen-TEN-uh-ree",
+      "appearsIn": [
+        "memorial-church.main"
+      ]
+    },
+    "Annenberg": {
+      "say": "AN-en-berg",
+      "appearsIn": [
+        "memorial-hall.main",
+        "memorial-hall.insider"
+      ]
+    },
+    "Van Brunt": {
+      "say": "van BRUNT",
+      "appearsIn": [
+        "memorial-hall.main"
+      ]
+    },
+    "Bilhah": {
+      "say": "BILL-hah",
+      "appearsIn": [
+        "wadsworth-house.main"
+      ]
+    },
+    "Juba": {
+      "say": "JOO-buh",
+      "appearsIn": [
+        "wadsworth-house.main"
+      ]
+    },
+    "Elbridge Gerry": {
+      "say": "EL-bridge GERR-ee",
+      "appearsIn": []
+    },
+    "Veritas": {
+      "say": "veh-ri-tas",
+      "appearsIn": [
+        "johnston-gate.main"
+      ]
+    },
+    "Peabody": {
+      "say": "PEE-buh-dee",
+      "appearsIn": []
+    },
+    "Quincy": {
+      "say": "QUIN-zee",
+      "appearsIn": []
+    },
+    "Trumbauer": {
+      "say": "TRUM-bow-er",
+      "appearsIn": []
+    },
+    "Brigham": {
+      "say": "BRIG-um",
+      "appearsIn": [
+        "science-center-plaza.main"
+      ]
+    },
+    "Stoughton": {
+      "say": "STOW-tun",
+      "appearsIn": []
+    }
+  }
+}

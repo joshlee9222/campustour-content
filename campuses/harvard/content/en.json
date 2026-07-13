@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "campusId": "harvard",
+  "language": "en",
+  "version": 1,
+  "campus": {
+    "name": "Harvard University",
+    "tagline": "America's oldest university, founded 1636",
+    "description": "Walk Harvard Yard with stories in your ears: a statue built on three lies, a library born from the Titanic, a gate designed to look older than it is, and the lawn where the Marshall Plan was announced. About 10 stops, 35 to 50 minutes at an easy pace."
+  },
+  "stops": {
+    "johnston-gate": {
+      "title": "Johnston Gate",
+      "transcript": "Welcome to Harvard. The brick-and-iron gate before you is Johnston Gate, the main entrance to Harvard Yard — and it's something of a beautiful fake. Built in 1889, it was the first gate ever added to the Yard, which for two and a half centuries had made do with a wooden fence. The architects at McKim, Mead and White wanted their brand-new gate to blend in with its colonial neighbors, so the bricks were deliberately handmade and wood-burned to look a century and a half older than they are. Look for the Harvard shield with its motto — Veritas, truth — spelled across three open books. The gate honors Samuel Johnston of Chicago, class of 1855, whose will paid for it. And the two buildings flanking the gate are the real thing: on one side stands Massachusetts Hall, built in 1720, the oldest Harvard building still standing — John Adams, Samuel Adams, and John Hancock all lived there as students. Today, first-year students sleep on its top floor, directly above the offices of the university president.",
+      "audio": {
+        "file": "media/audio/en/johnston-gate.mp3",
+        "durationSeconds": 65
+      },
+      "transition": {
+        "transcript": "Next up: Holden Chapel, about a one-minute walk. Head deeper into the Yard and look for a small Georgian chapel with a blue-and-gold crest on its gable.",
+        "audio": {
+          "file": "media/audio/en/johnston-gate.transition.mp3",
+          "durationSeconds": 10
+        }
+      },
+      "imageCaptions": {
+        "img1": "Johnston Gate, the 1889 main entrance to Harvard Yard",
+        "img2": "The gate's brickwork was deliberately aged to match its colonial neighbors"
+      }
+    },
+    "holden-chapel": {
+      "title": "Holden Chapel",
+      "transcript": "This small Georgian building with the ornate blue-and-gold crest is Holden Chapel, completed in 1744 — the third-oldest building at Harvard, paid for by a four-hundred-pound gift from Mrs. Samuel Holden, the widow of a governor of the Bank of England. Her family's coat of arms still decorates the gable. Don't let the word chapel fool you: this building has lived many lives. In 1775, during the Siege of Boston, it barracked General Washington's troops. And from 1783, John Warren — founder of Harvard Medical School — used it as an anatomy lecture hall and dissection theater. That history literally resurfaced in 1999, when renovation workers digging in the basement unearthed human remains from the medical school era, along with a shoe, buttons, and broken glass tubes bearing traces of arsenic, mercury, and lead. Today the chapel has a gentler occupation: it's the rehearsal home of Harvard's Holden Choirs, and if you pass at the right hour, you may hear voices drifting through the eighteenth-century walls.",
+      "audio": {
+        "file": "media/audio/en/holden-chapel.mp3",
+        "durationSeconds": 67
+      },
+      "transition": {
+        "transcript": "Next: Science Center Plaza, about a two-minute walk. Head toward the north edge of the Yard and continue to the wide open plaza with a circle of granite boulders.",
+        "audio": {
+          "file": "media/audio/en/holden-chapel.transition.mp3",
+          "durationSeconds": 11
+        }
+      },
+      "imageCaptions": {
+        "img1": "Holden Chapel, completed 1744, with the Holden family crest on its gable",
+        "img2": "Detail of the blue-and-gold Holden coat of arms"
+      }
+    },
+    "science-center-plaza": {
+      "title": "Science Center Plaza",
+      "transcript": "The circle of boulders in this plaza is Tanner Fountain — and there's no pool, no basin, and sometimes no water at all. A hundred and fifty-nine granite boulders sit in rings sixty feet across, recalling the stone-strewn farm fields of old New England. From spring through fall, a fine mist hovers over the stones; in winter, the fountain switches to steam piped from the university's heating plant, so it keeps running even in the snow. Created in 1984 by landscape architect Peter Walker with steam artist Joan Brigham, it's considered a pioneering work of landscape-as-art, honored with a national Landmark Award. The stepped concrete building behind the plaza is the Science Center, built in the early 1970s thanks to a twelve-and-a-half-million-dollar gift from Edwin Land, inventor of the Polaroid camera. Campus legend insists the building's terraced profile was designed to resemble an early Polaroid camera in his honor. Its architect, the Catalan designer Josep Lluís Sert, reportedly found the suggestion outrageous — and denied it to the end.",
+      "audio": {
+        "file": "media/audio/en/science-center-plaza.mp3",
+        "durationSeconds": 68
+      },
+      "transition": {
+        "transcript": "Next: Memorial Hall, about a two-minute walk. Head toward the massive cathedral-like building with the colorful tower — you can't miss it.",
+        "audio": {
+          "file": "media/audio/en/science-center-plaza.transition.mp3",
+          "durationSeconds": 9
+        }
+      },
+      "imageCaptions": {
+        "img1": "Tanner Fountain's 159 granite boulders, misting in warm months and steaming in winter",
+        "img2": "Science Center Plaza, one of Harvard's liveliest gathering spaces"
+      }
+    },
+    "memorial-hall": {
+      "title": "Memorial Hall",
+      "transcript": "This building looks like a Gothic cathedral, but it's a war memorial. Memorial Hall was built between 1870 and 1877 to honor the Harvard men who died fighting for the Union in the Civil War — inside the great transept, twenty-eight white marble tablets carry a hundred and thirty-six names. Harvard's Confederate dead are deliberately absent: the building was a statement of the Union and abolitionist cause. The design, by alumni William Robert Ware and Henry Van Brunt, won a blind competition and became one of America's most dramatic examples of High Victorian Gothic. The great hall inside, Annenberg Hall, served as the college dining hall for fifty years — and with its hammer-beam ceiling, walnut paneling, and stained glass, students endlessly compare it to Hogwarts. The tower above has its own drama: its upper half burned off in a 1956 fire, and the building stood decapitated for forty years until the tower was finally rebuilt in 1996.",
+      "audio": {
+        "file": "media/audio/en/memorial-hall.mp3",
+        "durationSeconds": 62
+      },
+      "insider": {
+        "transcript": "Here's the detail visitors usually miss: Annenberg Hall, that Hogwarts-like dining hall, is for first-year students only — upperclassmen aren't part of the seating. And the east wing holds Sanders Theatre, a thousand-seat wooden hall from 1875 whose stage has hosted Winston Churchill, Franklin Roosevelt, and Martin Luther King Jr. If a public event is on, it's one of the few ways to see the building's interior craftsmanship up close.",
+        "audio": {
+          "file": "media/audio/en/memorial-hall.insider.mp3",
+          "durationSeconds": 27
+        }
+      },
+      "transition": {
+        "transcript": "Next: Sever Hall, about a two-minute walk. Head back into the Yard and look for the rounded brick building with a deep arched entrance.",
+        "audio": {
+          "file": "media/audio/en/memorial-hall.transition.mp3",
+          "durationSeconds": 9
+        }
+      },
+      "imageCaptions": {
+        "img1": "Memorial Hall's High Victorian Gothic facade and rebuilt tower",
+        "img2": "Annenberg Hall, the dining hall students compare to Hogwarts"
+      }
+    },
+    "sever-hall": {
+      "title": "Sever Hall",
+      "transcript": "The rounded brick building before you is Sever Hall, completed in 1880 by Henry Hobson Richardson — the architect of Boston's Trinity Church — and considered one of his masterpieces. It's built from roughly one point three million bricks in some sixty different molded varieties: look closely and you'll see the ornament isn't applied stone, it's carved and shaped in the brick itself. But the reason students bring visitors here is hiding in the deep entrance arch facing the lawn. Stand close to the brick on one side of the arch and have a friend stand at the other side, a dozen feet away. Whisper directly into the wall — and your friend will hear you clearly, as if the building itself carried the message. The whispering arch is a quirk of the curved masonry, a favorite campus secret, and free to try. One tip you'll be glad to know: the name is pronounced SEE-ver, like fever — not SEV-er. Locals can tell a visitor by that one syllable.",
+      "audio": {
+        "file": "media/audio/en/sever-hall.mp3",
+        "durationSeconds": 59
+      },
+      "transition": {
+        "transcript": "Next: Emerson Hall, just a one-minute walk. Look for the brick building with an inscription carved above its columns.",
+        "audio": {
+          "file": "media/audio/en/sever-hall.transition.mp3",
+          "durationSeconds": 8
+        }
+      },
+      "imageCaptions": {
+        "img1": "Sever Hall, H.H. Richardson's 1880 masterpiece — home of the whispering arch"
+      }
+    },
+    "emerson-hall": {
+      "title": "Emerson Hall",
+      "transcript": "This is Emerson Hall, home of Harvard's philosophy department — the building where William James, Josiah Royce, and George Santayana shaped American philosophy. When it opened in 1905, it was hailed as the first building in America devoted entirely to philosophy, and it's named for Ralph Waldo Emerson. Look up at the inscription carved over the entrance, because it hides a story. President Charles Eliot asked William James what words should crown the building, and James proposed the Greek philosopher Protagoras: man is the measure of all things. The carving proceeded behind a canvas-covered scaffold — and when the canvas came down, James discovered that Eliot had quietly overruled him. The stone reads, from the Book of Psalms: What is man that thou art mindful of him. The story goes that this was Eliot's pointed reply to the philosophers — a question, aimed forever at the people who work inside. Film fans may also recognize the building: it played Barrett Hall in the 1970 film Love Story, the first movie ever allowed to shoot at Harvard.",
+      "audio": {
+        "file": "media/audio/en/emerson-hall.mp3",
+        "durationSeconds": 68
+      },
+      "transition": {
+        "transcript": "Next: Memorial Church, about a one-to-two-minute walk. Head toward the white spire rising above the trees at the edge of the big lawn.",
+        "audio": {
+          "file": "media/audio/en/emerson-hall.transition.mp3",
+          "durationSeconds": 9
+        }
+      },
+      "imageCaptions": {
+        "img1": "Emerson Hall, the first American building devoted to philosophy",
+        "img2": "The inscription President Eliot swapped in over William James's choice"
+      }
+    },
+    "memorial-church": {
+      "title": "Memorial Church & Tercentenary Theatre",
+      "transcript": "The white spire belongs to Memorial Church, dedicated on Armistice Day 1932 in memory of the Harvard men who died in the First World War — three hundred seventy-three names are carved in stone inside. Among the World War Two names added later is one marked enemy casualty: Adolf Sannwald, a German pastor who had studied at Harvard, sheltered Jews, refused to join the Nazi Party, and died after being drafted to the Russian front. The university once called his inclusion an error to be corrected. The name was never removed — and today the church tells his story with pride. Now turn and take in the great lawn between the church and the columned library facing it. This is Tercentenary Theatre, named for Harvard's three-hundredth birthday celebration in 1936. Every May, tens of thousands of chairs fill this grass for commencement — a ceremony Harvard has held since 1642. And on this lawn in June 1947, Secretary of State George Marshall stood on the church steps and, in a speech of barely eleven minutes, announced the plan to rebuild postwar Europe that would carry his name.",
+      "audio": {
+        "file": "media/audio/en/memorial-church.mp3",
+        "durationSeconds": 72
+      },
+      "transition": {
+        "transcript": "Next: Widener Library, about a one-minute walk. Cross the lawn toward the grand staircase and the row of massive stone columns.",
+        "audio": {
+          "file": "media/audio/en/memorial-church.transition.mp3",
+          "durationSeconds": 8
+        }
+      },
+      "imageCaptions": {
+        "img1": "Memorial Church, dedicated on Armistice Day 1932",
+        "img2": "Tercentenary Theatre, Harvard's ceremonial front lawn"
+      }
+    },
+    "widener-library": {
+      "title": "Widener Library",
+      "transcript": "The building at the top of this grand staircase is the Widener Library — and it exists because of the Titanic. Harry Elkins Widener, class of 1907, was a passionate young book collector who went down with the ship in April 1912, along with his father. His mother Eleanor survived in a lifeboat, and she gave Harvard this library as a memorial to her son. His own rare books still sit at the building's heart, in a memorial room where fresh flowers are placed. The scale is hard to grasp from outside: about three and a half million volumes on some fifty-seven miles of shelving, across ten levels of stacks — reputedly the last great American library built as self-supporting masonry, meaning the bookshelves themselves help hold the building up. The design was directed by Julian Abele, one of the first professionally trained Black architects in America, who later shaped the campus of Duke University. And in 1969, a thief hiding overnight lowered himself on a rope to steal the library's Gutenberg Bible — then fell fifty feet on the climb out, fracturing his skull. The Bible survived.",
+      "audio": {
+        "file": "media/audio/en/widener-library.mp3",
+        "durationSeconds": 70
+      },
+      "insider": {
+        "transcript": "About that famous campus legend: the story goes that Eleanor Widener, haunted by the Titanic, required every Harvard student to pass a swimming test. Harvard's own records show no evidence she asked for any such thing. What she actually demanded was stricter: her chosen architects — and a promise that the library's exterior never be altered. The swimming test belongs on the shelf of great Harvard myths, right next to the ice cream she supposedly endowed at every meal.",
+        "audio": {
+          "file": "media/audio/en/widener-library.insider.mp3",
+          "durationSeconds": 30
+        }
+      },
+      "transition": {
+        "transcript": "Next: the John Harvard Statue, about a one-minute walk. Head toward the granite building across the Yard and the bronze figure seated in front of it — usually with a small crowd.",
+        "audio": {
+          "file": "media/audio/en/widener-library.transition.mp3",
+          "durationSeconds": 12
+        }
+      },
+      "imageCaptions": {
+        "img1": "Widener Library's columned facade above Tercentenary Theatre",
+        "img2": "The grand staircase, a favorite photo spot since 1915"
+      }
+    },
+    "john-harvard-statue": {
+      "title": "John Harvard Statue",
+      "transcript": "The seated bronze figure before the white granite building is the John Harvard Statue — known on campus as the Statue of Three Lies. The inscription reads: John Harvard, Founder, 1638. Every claim is false. First, it isn't John Harvard: no portrait of him survived, so when Daniel Chester French — who would later sculpt the Lincoln Memorial — cast this figure in 1884, he modeled the face on a living student. Second, John Harvard didn't found the college; the Massachusetts colonial government did. And third, that happened in 1636, not 1638. The real John Harvard was a dying young minister who left the new college his four hundred books and half his estate — enough for a grateful colony to give the school his name. You'll likely see visitors lining up to rub the statue's gleaming left shoe for luck. Here's the secret: that tradition was invented in the 1990s — by tour guides. Millions of hands later, the shoe shines gold anyway. The granite building behind the statue is University Hall, designed in 1813 by Charles Bulfinch, architect of the Massachusetts State House.",
+      "audio": {
+        "file": "media/audio/en/john-harvard-statue.mp3",
+        "durationSeconds": 74
+      },
+      "insider": {
+        "transcript": "Why do Harvard students smile when tourists rub the famous shoe? Campus lore — well documented in the student press — holds that undergraduates have long made the statue's foot a target of late-night pranks of the least sanitary kind. Whether to touch it is entirely your call. Students mostly don't.",
+        "audio": {
+          "file": "media/audio/en/john-harvard-statue.insider.mp3",
+          "durationSeconds": 19
+        }
+      },
+      "transition": {
+        "transcript": "Our last stop: Wadsworth House, about a two-minute walk. Head toward the Yard's southern edge and look for a yellow clapboard house tucked against the street.",
+        "audio": {
+          "file": "media/audio/en/john-harvard-statue.transition.mp3",
+          "durationSeconds": 9
+        }
+      },
+      "imageCaptions": {
+        "img1": "The John Harvard Statue — the 'Statue of Three Lies'",
+        "img2": "University Hall, Charles Bulfinch's granite landmark of 1813"
+      }
+    },
+    "wadsworth-house": {
+      "title": "Wadsworth House",
+      "transcript": "This yellow colonial house, wedged against the bustle of Harvard Square, is Wadsworth House, built in 1726 as the home of Harvard's president — nine of them lived here over more than a century, and Ralph Waldo Emerson lived here as a student. It stands on the site of Harvard's very first building. For two weeks in July 1775, this house served as George Washington's first headquarters after he took command of the Continental Army. But its most important story was hidden for centuries: in the 1700s, four enslaved people — Titus, Venus, Bilhah, and Juba — lived and worked in this house as the property of two Harvard presidents. In 2016, Harvard unveiled a plaque here bearing their names, with civil-rights leader John Lewis attending the dedication. Today the house holds the offices that organize commencement — and it makes a fitting last stop: nearly three centuries of American history, glory and shame together, in one small yellow house. Thank you for walking Harvard with us. Harvard Square, with its bookstores and cafes, is just steps away.",
+      "audio": {
+        "file": "media/audio/en/wadsworth-house.mp3",
+        "durationSeconds": 72
+      },
+      "imageCaptions": {
+        "img1": "Wadsworth House, built 1726 — Washington's first headquarters and home to nine Harvard presidents"
+      }
+    }
+  }
+}

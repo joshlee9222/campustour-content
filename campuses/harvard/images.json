@@ -1,0 +1,25 @@
+{
+  "campusId": "harvard",
+  "description": "Wikimedia Commons source mapping for image files referenced by manifest.json. Fetched by scripts/content/fetch_images.py. Licenses verified 2026-07-11/12; credits live in manifest.json per image.",
+  "images": {
+    "media/cover.jpg": "Widener Library, Harvard University.jpg",
+    "media/images/johnston-gate-1.jpg": "Johnston Gate (Harvard Yard) - IMG 8974.JPG",
+    "media/images/johnston-gate-2.jpg": "Johnston Gate, Harvard, Cambridge MA.jpg",
+    "media/images/holden-chapel-1.jpg": "Holden Chapel, Harvard University.JPG",
+    "media/images/holden-chapel-2.jpg": "Holden Chapel detail - Harvard University - DSC04680.JPG",
+    "media/images/science-center-plaza-1.jpg": "Tanner Fountain, Harvard University - IMG 9014-1.JPG",
+    "media/images/science-center-plaza-2.jpg": "Science Center Plaza bench.jpg",
+    "media/images/memorial-hall-1.jpg": "Memorial Hall (Harvard University) - facade view.JPG",
+    "media/images/memorial-hall-2.jpg": "Annenberg Hall, Memorial Hall, Harvard.jpg",
+    "media/images/sever-hall-1.jpg": "Sever Hall (Harvard University) - west facade.JPG",
+    "media/images/emerson-hall-1.jpg": "Emerson Hall Harvard.jpg",
+    "media/images/emerson-hall-2.jpg": "Harvard University - Emerson Hall (53667817797).jpg",
+    "media/images/memorial-church-1.jpg": "Memorial Church, Harvard Univ, Cambridge, Massachusetts.jpg",
+    "media/images/memorial-church-2.jpg": "Table and chairs in front of the Tercentenary Theatre, Harvard Yard, Cambridge, Massachusetts, US (PPL3-Altered) julesvernex2.jpg",
+    "media/images/widener-library-1.jpg": "Widener Library, Harvard University.jpg",
+    "media/images/widener-library-2.jpg": "Widener Library front.jpg",
+    "media/images/john-harvard-statue-1.jpg": "John Harvard statue at Harvard University.jpg",
+    "media/images/john-harvard-statue-2.jpg": "University Hall.JPG",
+    "media/images/wadsworth-house-1.jpg": "Wadsworth House.JPG"
+  }
+}

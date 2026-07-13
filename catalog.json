@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "campuses": [
+    {
+      "id": "harvard",
+      "name": "Harvard University",
+      "shortName": "Harvard",
+      "city": "Cambridge, MA",
+      "country": "US",
+      "cluster": "boston",
+      "status": "available",
+      "center": {
+        "lat": 42.37444,
+        "lng": -71.11694
+      },
+      "coverImage": "media/cover.jpg",
+      "manifestUrl": "campuses/harvard/manifest.json",
+      "manifestVersion": 1,
+      "languages": [
+        "en",
+        "es",
+        "zh"
+      ],
+      "stats": {
+        "stopCount": 10,
+        "highlightCount": 5,
+        "routeDistanceMeters": 1050,
+        "estimatedMinutes": {
+          "min": 35,
+          "max": 45
+        },
+        "totalAudioSeconds": 838,
+        "downloadSizeMB": 27
+      }
+    },
+    {
+      "id": "mit",
+      "name": "Massachusetts Institute of Technology",
+      "shortName": "MIT",
+      "city": "Cambridge, MA",
+      "country": "US",
+      "cluster": "boston",
+      "center": {
+        "lat": 42.3601,
+        "lng": -71.0942
+      },
+      "status": "coming_soon"
+    },
+    {
+      "id": "stanford",
+      "name": "Stanford University",
+      "shortName": "Stanford",
+      "city": "Stanford, CA",
+      "country": "US",
+      "cluster": "bay-area",
+      "center": {
+        "lat": 37.4275,
+        "lng": -122.1697
+      },
+      "status": "coming_soon"
+    },
+    {
+      "id": "yale",
+      "name": "Yale University",
+      "shortName": "Yale",
+      "city": "New Haven, CT",
+      "country": "US",
+      "cluster": "northeast",
+      "center": {
+        "lat": 41.3163,
+        "lng": -72.9223
+      },
+      "status": "coming_soon"
+    }
+  ]
+}
